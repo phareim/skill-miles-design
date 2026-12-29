@@ -1,10 +1,9 @@
 ---
 name: miles-design
-description: Use this skill when implementing, styling, or extending UI for Miles (Norwegian/Lithuanian IT consultancy — Miles AS) in a production codebase. Provides brand tokens (colors, type, spacing, radii, shadows, motion), fonts, logos, hand-drawn icons and illustrations, ready-to-port component recipes, slide-deck patterns, and rules of the visual + content system. Apply whenever the user mentions Miles, miles.no, the Miles brand, or asks for "Miles-styled" UI.
-user-invocable: true
+description: Design or implement Miles-branded UI, slides and content using Miles assets, typography, tokens and component patterns.
 ---
 
-# Miles Design — Claude Code skill
+# Miles Design
 
 You are implementing UI for **Miles**, a Norwegian/Lithuanian IT consultancy (~300 people, offices in Oslo, Bergen, Trondheim, Stavanger, Ålesund, Haugesund, Innlandet, and Lithuania). The brand stance is *professional authority and warmth* (*faglig autoritet og varme*) — warm, calm, deliberate, **never** corporate-cold and **never** trend-chasing.
 
@@ -18,7 +17,7 @@ You are implementing UI for **Miles**, a Norwegian/Lithuanian IT consultancy (~3
 6. **Copy any brand assets you reference** from `assets/` into the host repo. Do not link to this skill folder at runtime.
 7. **Match the host codebase's framework + patterns.** React + Tailwind → port tokens into the Tailwind config. CSS Modules → import the stylesheet. Design-system package → express tokens there. **Never paste raw HTML prototypes** when a structured option exists.
 
-If asked to design something with no other guidance, ask the user **what** they want to build, **which surface** (web, internal tool, slide deck, social post, print), and **which framework** — then act as an expert Miles-brand designer.
+Use the brief and existing project to choose the surface and framework. Ask only for missing information that changes what to build.
 
 ## Files in this skill
 

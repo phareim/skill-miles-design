@@ -1,6 +1,6 @@
-# miles-design — a Claude Code skill
+# miles-design
 
-A Claude Code skill for designing UI in the **Miles** brand system. Miles is a Norwegian/Lithuanian IT consultancy; this skill packages the brand's tokens, fonts, illustrations, hand-drawn icons, component recipes, and slide patterns so Claude Code (and humans) can produce on-brand work in any framework.
+An agent skill for designing UI in the **Miles** brand system. Miles is a Norwegian/Lithuanian IT consultancy; this skill packages the brand's tokens, fonts, illustrations, hand-drawn icons, component recipes, and slide patterns for on-brand work in any framework.
 
 > Brand stance: *professional authority and warmth* — warm, calm, deliberate. Never corporate-cold, never trend-chasing.
 
@@ -8,7 +8,7 @@ A Claude Code skill for designing UI in the **Miles** brand system. Miles is a N
 
 | Path | Purpose |
 |---|---|
-| `SKILL.md` | Skill manifest + entry point. Loaded by Claude Code when the skill activates. |
+| `SKILL.md` | Skill manifest and entry point. |
 | `BRAND.md` | Full brand system reference — content rules, colour, type, layout, animation, anti-patterns. |
 | `ASSETS.md` | Catalog of every bundled icon / illustration / logo — filename → meaning → use. |
 | `examples/web/index.html` | Rendered reference page — tokens + components applied, light + dark. Open in a browser. |
@@ -23,15 +23,16 @@ A Claude Code skill for designing UI in the **Miles** brand system. Miles is a N
 | `assets/service-icons/` | Five service-area marks (regular + circle variants). |
 | `assets/illustrations/` | Hand-drawn PNG/SVG people scenes. |
 
-## Install as a Claude Code skill
+## Install
 
-Clone or symlink this repo into your local Claude Code skills directory:
+Clone once and link the same folder into the clients you use. Claude Code reads `~/.claude/skills/miles-design`. Codex and OpenCode read `~/.agents/skills/miles-design`.
 
 ```bash
-git clone git@github.com:phareim/skill-miles-design.git ~/.claude/skills/miles-design
+git clone git@github.com:phareim/skill-miles-design.git
+mkdir -p ~/.claude/skills ~/.agents/skills
+ln -s "$PWD/skill-miles-design" ~/.claude/skills/miles-design
+ln -s "$PWD/skill-miles-design" ~/.agents/skills/miles-design
 ```
-
-Then in any Claude Code session, the skill is auto-discovered and Claude can invoke it via the `Skill` tool. It also auto-activates when you mention Miles, miles.no, or "Miles-styled" UI.
 
 ## Use the assets in a host project
 
